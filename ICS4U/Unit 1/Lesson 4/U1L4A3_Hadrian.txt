@@ -1,0 +1,6 @@
+SET a as the assignment's list
+SET n as the length of a
+FOR i as 0 TO n-1
+	FOR j as i TO n-1
+		IF a[i] > a[j] THEN
+			SWAP a[i] and a[j]
