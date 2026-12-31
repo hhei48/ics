@@ -2,7 +2,7 @@
 This repository holds all of my ICS3U and ICS4U coursework. Includes python source codes, diagrams, documents, graphics, and diagram templates.
 
 ## Running
-Before running anything, you must have [uv]([htt](https://docs.astral.sh/uv/)) installed:
+Before running anything, you must have [uv](https://docs.astral.sh/uv/) installed:
 ```sh
 curl -LsSf https://astral.sh/uv/install.sh | sh
 ```
