@@ -1,10 +1,10 @@
 [project]
 name = "ics"
 version = "0.1.0"
-description = "Add your description here"
+description = "OSSD ICS3U and ICS4U coursework"
 readme = "README.md"
 authors = [
-    { name = "Hadrian", email = "h@hadrian.cc" }
+    { name = "Hadrian", email = "gh-ics@hadri.ac" }
 ]
 requires-python = ">=3.14"
 dependencies = [
